@@ -1,0 +1,13 @@
+fastapi==0.135.1
+uvicorn[standard]==0.42.0
+SQLAlchemy==2.0.48
+psycopg[binary]==3.3.3
+pydantic==2.12.5
+scikit-learn==1.8.0
+pandas==2.3.3
+numpy==2.4.3
+joblib==1.5.3
+requests==2.32.5
+streamlit==1.55.0
+plotly==6.5.2
+streamlit-autorefresh==1.0.1
